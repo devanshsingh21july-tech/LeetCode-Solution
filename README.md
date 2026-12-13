@@ -38,6 +38,7 @@
 | [0628-maximum-product-of-three-numbers](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/0628-maximum-product-of-three-numbers) |
 | [0646-maximum-length-of-pair-chain](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/0646-maximum-length-of-pair-chain) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/0744-find-smallest-letter-greater-than-target) |
+| [0860-lemonade-change](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/0860-lemonade-change) |
 | [0875-koko-eating-bananas](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/0875-koko-eating-bananas) |
 | [0977-squares-of-a-sorted-array](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/0977-squares-of-a-sorted-array) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/1011-capacity-to-ship-packages-within-d-days) |
@@ -201,6 +202,7 @@
 | [0455-assign-cookies](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/0455-assign-cookies) |
 | [0646-maximum-length-of-pair-chain](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/0646-maximum-length-of-pair-chain) |
 | [0680-valid-palindrome-ii](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/0680-valid-palindrome-ii) |
+| [0860-lemonade-change](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/0860-lemonade-change) |
 ## Backtracking
 |  |
 | ------- |
