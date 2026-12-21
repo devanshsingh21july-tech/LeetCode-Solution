@@ -1,14 +1,11 @@
 class Solution {
     public String toLowerCase(String s) {
-        StringBuilder result=new StringBuilder();
-        for(int i=0;i<s.length();i++){
-            char ch=s.charAt(i);
-            if(ch>='A' && ch<='Z'){
-                ch=(char)(ch+32);
-
+        char[] arr=s.toCharArray();
+        for(int i =0;i<arr.length;i++){
+            if(arr[i]>='A' && arr[i]<='Z'){
+                arr[i]=(char) (arr[i]+32);
             }
-            result.append(ch);
         }
-        return result.toString();
+        return new String(arr);
     }
 }
