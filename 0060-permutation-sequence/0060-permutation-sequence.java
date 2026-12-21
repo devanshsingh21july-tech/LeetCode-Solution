@@ -7,11 +7,8 @@ class Solution {
         for (int i = 1; i <= n; i++) {
             numbers.add(i);
             if (i < n) fact *= i;
-        }
-
-        k--;
+        } k--;
         StringBuilder sb = new StringBuilder();
-
         for (int i = n - 1; i >= 1; i--) {
             int idx = k / fact;
             sb.append(numbers.remove(idx));
@@ -19,7 +16,6 @@ class Solution {
             fact /= i;
         }
         sb.append(numbers.get(0));
-
         return sb.toString();
     }
 }
