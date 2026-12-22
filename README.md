@@ -8,6 +8,7 @@
 | [0033-search-in-rotated-sorted-array](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/0033-search-in-rotated-sorted-array) |
 | [0037-sudoku-solver](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/0037-sudoku-solver) |
 | [0039-combination-sum](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/0039-combination-sum) |
+| [0046-permutations](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/0046-permutations) |
 | [0049-group-anagrams](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/0049-group-anagrams) |
 | [0055-jump-game](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/0055-jump-game) |
 | [0059-spiral-matrix-ii](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/0059-spiral-matrix-ii) |
@@ -218,6 +219,7 @@
 | ------- |
 | [0037-sudoku-solver](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/0037-sudoku-solver) |
 | [0039-combination-sum](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/0039-combination-sum) |
+| [0046-permutations](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/0046-permutations) |
 | [0079-word-search](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/0079-word-search) |
 ## Recursion
 |  |
