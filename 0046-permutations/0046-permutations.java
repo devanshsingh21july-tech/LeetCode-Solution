@@ -18,7 +18,7 @@ class Solution {
         }
     
         for(int i=0;i<nums.length;i++){
-            if(used[i]){
+            if(used[i]==true){
                 continue;
             }
             current.add(nums[i]);
