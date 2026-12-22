@@ -2,7 +2,7 @@ class Solution {
     public int findTargetSumWays(int[] nums, int target) {
         return solve(nums, 0, 0, target);
     }
-    private int solve(int[] arr, int i, int cs, int target) {
+    public int solve(int[] arr, int i, int cs, int target) {
         if (i == arr.length) {
             return cs == target ? 1 : 0;
         }
