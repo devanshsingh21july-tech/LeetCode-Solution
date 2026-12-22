@@ -86,6 +86,7 @@
 | [0137-single-number-ii](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/0137-single-number-ii) |
 | [0268-missing-number](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/0268-missing-number) |
 | [0342-power-of-four](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/0342-power-of-four) |
+| [0779-k-th-symbol-in-grammar](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/0779-k-th-symbol-in-grammar) |
 | [2527-find-xor-beauty-of-array](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/2527-find-xor-beauty-of-array) |
 ## Hash Table
 |  |
@@ -123,6 +124,7 @@
 | [0326-power-of-three](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/0342-power-of-four) |
 | [0628-maximum-product-of-three-numbers](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/0628-maximum-product-of-three-numbers) |
+| [0779-k-th-symbol-in-grammar](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/0779-k-th-symbol-in-grammar) |
 | [2235-add-two-integers](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/2235-add-two-integers) |
 | [2469-convert-the-temperature](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/2469-convert-the-temperature) |
 | [2527-find-xor-beauty-of-array](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/2527-find-xor-beauty-of-array) |
@@ -234,6 +236,7 @@
 | [0234-palindrome-linked-list](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/0234-palindrome-linked-list) |
 | [0326-power-of-three](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/0342-power-of-four) |
+| [0779-k-th-symbol-in-grammar](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/0779-k-th-symbol-in-grammar) |
 ## Divide and Conquer
 |  |
 | ------- |
