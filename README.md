@@ -36,6 +36,7 @@
 | [0454-4sum-ii](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/0454-4sum-ii) |
 | [0455-assign-cookies](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/0455-assign-cookies) |
 | [0485-max-consecutive-ones](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/0485-max-consecutive-ones) |
+| [0494-target-sum](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/0494-target-sum) |
 | [0496-next-greater-element-i](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/0496-next-greater-element-i) |
 | [0540-single-element-in-a-sorted-array](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/0540-single-element-in-a-sorted-array) |
 | [0542-01-matrix](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/0542-01-matrix) |
@@ -62,6 +63,7 @@
 | [0055-jump-game](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/0055-jump-game) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0322-coin-change](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/0322-coin-change) |
+| [0494-target-sum](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/0494-target-sum) |
 | [0542-01-matrix](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/0542-01-matrix) |
 | [0646-maximum-length-of-pair-chain](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/0646-maximum-length-of-pair-chain) |
 ## Breadth-First Search
@@ -77,6 +79,7 @@
 |  |
 | ------- |
 | [0322-coin-change](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/0322-coin-change) |
+| [0494-target-sum](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/0494-target-sum) |
 ## Complete Knapsack
 |  |
 | ------- |
@@ -225,6 +228,7 @@
 | [0039-combination-sum](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/0039-combination-sum) |
 | [0046-permutations](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/0046-permutations) |
 | [0079-word-search](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/0079-word-search) |
+| [0494-target-sum](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/0494-target-sum) |
 ## Recursion
 |  |
 | ------- |
@@ -474,4 +478,8 @@
 |  |
 | ------- |
 | [0646-maximum-length-of-pair-chain](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/0646-maximum-length-of-pair-chain) |
+## 0-1 Knapsack
+|  |
+| ------- |
+| [0494-target-sum](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/0494-target-sum) |
 <!---LeetCode Topics End-->
