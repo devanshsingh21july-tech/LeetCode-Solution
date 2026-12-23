@@ -126,6 +126,7 @@
 | [0189-rotate-array](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/0202-happy-number) |
 | [0268-missing-number](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/0268-missing-number) |
+| [0282-expression-add-operators](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/0282-expression-add-operators) |
 | [0326-power-of-three](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/0342-power-of-four) |
 | [0628-maximum-product-of-three-numbers](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/0628-maximum-product-of-three-numbers) |
@@ -183,6 +184,7 @@
 | [0179-largest-number](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/0179-largest-number) |
 | [0205-isomorphic-strings](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/0242-valid-anagram) |
+| [0282-expression-add-operators](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/0282-expression-add-operators) |
 | [0290-word-pattern](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/0290-word-pattern) |
 | [0332-reconstruct-itinerary](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/0332-reconstruct-itinerary) |
 | [0344-reverse-string](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/0344-reverse-string) |
@@ -228,6 +230,7 @@
 | [0039-combination-sum](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/0039-combination-sum) |
 | [0046-permutations](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/0046-permutations) |
 | [0079-word-search](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/0079-word-search) |
+| [0282-expression-add-operators](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/0282-expression-add-operators) |
 | [0494-target-sum](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/0494-target-sum) |
 ## Recursion
 |  |
