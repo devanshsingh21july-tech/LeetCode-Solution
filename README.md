@@ -10,6 +10,7 @@
 | [0039-combination-sum](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/0039-combination-sum) |
 | [0046-permutations](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/0046-permutations) |
 | [0049-group-anagrams](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/0049-group-anagrams) |
+| [0051-n-queens](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/0051-n-queens) |
 | [0055-jump-game](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/0055-jump-game) |
 | [0059-spiral-matrix-ii](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/0059-spiral-matrix-ii) |
 | [0066-plus-one](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/0066-plus-one) |
@@ -229,6 +230,7 @@
 | [0037-sudoku-solver](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/0037-sudoku-solver) |
 | [0039-combination-sum](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/0039-combination-sum) |
 | [0046-permutations](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/0046-permutations) |
+| [0051-n-queens](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/0051-n-queens) |
 | [0079-word-search](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/0079-word-search) |
 | [0282-expression-add-operators](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/0282-expression-add-operators) |
 | [0494-target-sum](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/0494-target-sum) |
@@ -433,6 +435,7 @@
 |  |
 | ------- |
 | [0037-sudoku-solver](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/0037-sudoku-solver) |
+| [0051-n-queens](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/0051-n-queens) |
 ## Dancing Links
 |  |
 | ------- |
