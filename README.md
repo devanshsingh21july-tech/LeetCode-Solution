@@ -214,6 +214,7 @@
 | [0234-palindrome-linked-list](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/0234-palindrome-linked-list) |
 | [0402-remove-k-digits](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/0402-remove-k-digits) |
 | [0496-next-greater-element-i](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/0496-next-greater-element-i) |
+| [0589-n-ary-tree-preorder-traversal](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/0589-n-ary-tree-preorder-traversal) |
 | [0901-online-stock-span](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/0901-online-stock-span) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/1910-remove-all-occurrences-of-a-substring) |
 ## Bracket Sequences
@@ -309,6 +310,7 @@
 | [0144-binary-tree-preorder-traversal](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/0145-binary-tree-postorder-traversal) |
 | [0332-reconstruct-itinerary](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/0332-reconstruct-itinerary) |
+| [0589-n-ary-tree-preorder-traversal](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/0589-n-ary-tree-preorder-traversal) |
 | [0733-flood-fill](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/0733-flood-fill) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [1038-binary-search-tree-to-greater-sum-tree](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/1038-binary-search-tree-to-greater-sum-tree) |
@@ -475,6 +477,7 @@
 | [0101-symmetric-tree](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/0101-symmetric-tree) |
 | [0144-binary-tree-preorder-traversal](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/0145-binary-tree-postorder-traversal) |
+| [0589-n-ary-tree-preorder-traversal](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/0589-n-ary-tree-preorder-traversal) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [1038-binary-search-tree-to-greater-sum-tree](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/1038-binary-search-tree-to-greater-sum-tree) |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/1161-maximum-level-sum-of-a-binary-tree) |
