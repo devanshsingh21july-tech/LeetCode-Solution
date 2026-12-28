@@ -21,13 +21,11 @@ class Solution {
         }
   
         Stack<TreeNode> stack = new Stack<>();
-        stack.push(root); // or stack.add(root)
+        stack.add(root); 
 
         while (!stack.isEmpty()) {
             TreeNode node = stack.pop();
             out.add(node.val);
-
-            // Right pehle push karte hain taaki left pehle pop ho (LIFO)
             if (node.right != null) {
                 stack.push(node.right);
             }
