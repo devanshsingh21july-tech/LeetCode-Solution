@@ -19,6 +19,7 @@
 | [0075-sort-colors](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/0075-sort-colors) |
 | [0079-word-search](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/0079-word-search) |
 | [0088-merge-sorted-array](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/0088-merge-sorted-array) |
+| [0090-subsets-ii](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/0090-subsets-ii) |
 | [0118-pascals-triangle](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/0118-pascals-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/0136-single-number) |
@@ -91,6 +92,7 @@
 ## Bit Manipulation
 |  |
 | ------- |
+| [0090-subsets-ii](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/0090-subsets-ii) |
 | [0136-single-number](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/0137-single-number-ii) |
 | [0268-missing-number](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/0268-missing-number) |
@@ -237,6 +239,7 @@
 | [0051-n-queens](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/0051-n-queens) |
 | [0052-n-queens-ii](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/0052-n-queens-ii) |
 | [0079-word-search](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/0079-word-search) |
+| [0090-subsets-ii](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/0090-subsets-ii) |
 | [0282-expression-add-operators](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/0282-expression-add-operators) |
 | [0494-target-sum](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/0494-target-sum) |
 ## Recursion
