@@ -5,7 +5,7 @@ class Solution {
         backtrack(result, new ArrayList<>(), nums, 0);
         return result;
     }
-    public void backtrack(List<List<Integer>> result, List<Integer> current, int[] nums, int start) {
+    private void backtrack(List<List<Integer>> result, List<Integer> current, int[] nums, int start) {
         result.add(new ArrayList<>(current));
         for (int i = start; i < nums.length; i++) {
             if (i > start && nums[i] == nums[i - 1]) {
