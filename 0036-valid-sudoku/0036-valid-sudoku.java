@@ -1,5 +1,3 @@
-import java.util.HashSet;
-import java.util.Set;
 class Solution {
     public boolean isValidSudoku(char[][] board) {
         Set<Character>[] rows = new HashSet[9];
