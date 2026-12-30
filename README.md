@@ -66,6 +66,7 @@
 |  |
 | ------- |
 | [0055-jump-game](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/0055-jump-game) |
+| [0095-unique-binary-search-trees-ii](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/0095-unique-binary-search-trees-ii) |
 | [0096-unique-binary-search-trees](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/0096-unique-binary-search-trees) |
 | [0118-pascals-triangle](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/0118-pascals-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -248,6 +249,7 @@
 | [0052-n-queens-ii](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/0052-n-queens-ii) |
 | [0079-word-search](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/0079-word-search) |
 | [0090-subsets-ii](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/0090-subsets-ii) |
+| [0095-unique-binary-search-trees-ii](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/0095-unique-binary-search-trees-ii) |
 | [0282-expression-add-operators](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/0282-expression-add-operators) |
 | [0494-target-sum](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/0494-target-sum) |
 ## Recursion
@@ -482,6 +484,7 @@
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/0094-binary-tree-inorder-traversal) |
+| [0095-unique-binary-search-trees-ii](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/0095-unique-binary-search-trees-ii) |
 | [0096-unique-binary-search-trees](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/0096-unique-binary-search-trees) |
 | [0101-symmetric-tree](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/0101-symmetric-tree) |
 | [0144-binary-tree-preorder-traversal](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/0144-binary-tree-preorder-traversal) |
@@ -495,6 +498,7 @@
 ## Binary Search Tree
 |  |
 | ------- |
+| [0095-unique-binary-search-trees-ii](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/0095-unique-binary-search-trees-ii) |
 | [0096-unique-binary-search-trees](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/0096-unique-binary-search-trees) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [1038-binary-search-tree-to-greater-sum-tree](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/1038-binary-search-tree-to-greater-sum-tree) |
@@ -502,6 +506,7 @@
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/0094-binary-tree-inorder-traversal) |
+| [0095-unique-binary-search-trees-ii](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/0095-unique-binary-search-trees-ii) |
 | [0096-unique-binary-search-trees](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/0096-unique-binary-search-trees) |
 | [0101-symmetric-tree](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/0101-symmetric-tree) |
 | [0144-binary-tree-preorder-traversal](https://github.com/devanshsingh21july-tech/LeetCode-Solution/tree/master/0144-binary-tree-preorder-traversal) |
