@@ -57,12 +57,10 @@ class MyLinkedList {
         if (index < 0 || index > size) {
             return;
         }
-
         if (index == 0) {
             addAtHead(val);
             return;
         }
-
         Node newNode = new Node(val);
         Node curr = head;
         for (int i = 0; i < index - 1; i++) {
@@ -77,7 +75,6 @@ class MyLinkedList {
         if (index < 0 || index >= size) {
             return;
         }
-
         if (index == 0) {
             head = head.next;
         } else {
